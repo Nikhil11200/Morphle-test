@@ -1,0 +1,3 @@
+# Ignore the generated numbers file (it's large and can be regenerated)
+numbers.txt
+
